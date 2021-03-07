@@ -1,3 +1,5 @@
+DO NOT READ - WIP
+
 Automation Framework concept for dummies
 
 Installed Java and the JDK, set the Environment Variables, added to PATH.  Installed Eclipse then downloaded the JAR files for JUnit and Selenium added to PATH.  
